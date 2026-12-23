@@ -1,7 +1,15 @@
-import React from "react";
-
 const Video = () => {
-  return <div>Video</div>;
+  return (
+    <div className="h-full w-full">
+      <video
+        className="h-full w-full object-cover"
+        autoPlay
+        loop
+        muted
+        src="/public/HeroVideo.mp4"
+      ></video>
+    </div>
+  );
 };
 
 export default Video;
